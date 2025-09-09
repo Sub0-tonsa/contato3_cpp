@@ -1,8 +1,8 @@
 /*
-	Name: Loop.cpp (for / para ... faça)
+	Name: Loop.cpp (for / para ... faÃ§a)
 	Author: Giovanni tonsa
 	Date: 09/09/25 12:18
-	Description: Programa para demonstrar a ultilização das estruturas de repetição
+	Description: Programa para demonstrar a ultilizaÃ§Ã£o das estruturas de repetiÃ§Ã£o
 */
 
 # include <stdio.h>
@@ -23,7 +23,6 @@ main(){
 		printf("%do numero: ", cont + 1);
 		scanf("%d", &num);
 		soma = soma + num;
-		cont++;
 	}
 
 	media = (float) soma / cont;
@@ -31,3 +30,4 @@ main(){
 	printf("Sua media e: %.2f", media);
 	
 }
+
